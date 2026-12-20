@@ -1,4 +1,4 @@
-# R Research Project
+# Research Project
 
 ## Overview
 Code and Data for the bachelor project Methodological choices in climate attribution.
